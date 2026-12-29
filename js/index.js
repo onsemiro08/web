@@ -30,7 +30,7 @@ $('.right_area').on('scroll', function () {
         } else if (currentSection === 'end') {
             mainSection = 'end';
         } else {
-            mainSection = 'project_bingrae';
+            mainSection = $('.project_index a').eq(1).attr('href').slice(1);
         }
 
         $('.project_index a[href="#' + mainSection + '"]').addClass('active');
